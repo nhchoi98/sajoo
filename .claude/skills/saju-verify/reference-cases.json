@@ -1,0 +1,182 @@
+[
+  {
+    "input": {
+      "year": 1990,
+      "month": 5,
+      "day": 15,
+      "hour": 13,
+      "minute": 30,
+      "gender": "male",
+      "calendar": "solar"
+    },
+    "expect": {
+      "ganji": {
+        "year": "경오",
+        "month": "신사",
+        "day": "경진",
+        "hour": "계미"
+      },
+      "ilgan": "경",
+      "ilganOhaeng": "금",
+      "woljji": "사",
+      "season": "여름",
+      "ohaengCount": {
+        "목": 0,
+        "화": 2,
+        "토": 2,
+        "금": 3,
+        "수": 1
+      },
+      "daewoonDirection": "순행",
+      "firstDaewoon": {
+        "startAge": 8,
+        "ganji": "임오",
+        "ganSipseong": "식신"
+      }
+    }
+  },
+  {
+    "input": {
+      "year": 2000,
+      "month": 1,
+      "day": 1,
+      "hour": 0,
+      "minute": 30,
+      "gender": "female",
+      "calendar": "solar"
+    },
+    "expect": {
+      "ganji": {
+        "year": "기묘",
+        "month": "병자",
+        "day": "무오",
+        "hour": "임자"
+      },
+      "ilgan": "무",
+      "ilganOhaeng": "토",
+      "woljji": "자",
+      "season": "겨울",
+      "ohaengCount": {
+        "목": 1,
+        "화": 2,
+        "토": 2,
+        "금": 0,
+        "수": 3
+      },
+      "daewoonDirection": "순행",
+      "firstDaewoon": {
+        "startAge": 2,
+        "ganji": "정축",
+        "ganSipseong": "정인"
+      }
+    }
+  },
+  {
+    "input": {
+      "year": 1975,
+      "month": 7,
+      "day": 7,
+      "hour": 22,
+      "minute": 15,
+      "gender": "female",
+      "calendar": "solar"
+    },
+    "expect": {
+      "ganji": {
+        "year": "을묘",
+        "month": "임오",
+        "day": "갑인",
+        "hour": "을해"
+      },
+      "ilgan": "갑",
+      "ilganOhaeng": "목",
+      "woljji": "오",
+      "season": "여름",
+      "ohaengCount": {
+        "목": 5,
+        "화": 1,
+        "토": 0,
+        "금": 0,
+        "수": 2
+      },
+      "daewoonDirection": "순행",
+      "firstDaewoon": {
+        "startAge": 1,
+        "ganji": "계미",
+        "ganSipseong": "정인"
+      }
+    }
+  },
+  {
+    "input": {
+      "year": 1984,
+      "month": 2,
+      "day": 4,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male",
+      "calendar": "solar"
+    },
+    "expect": {
+      "ganji": {
+        "year": "계해",
+        "month": "을축",
+        "day": "무진",
+        "hour": "무오"
+      },
+      "ilgan": "무",
+      "ilganOhaeng": "토",
+      "woljji": "축",
+      "season": "환절기",
+      "ohaengCount": {
+        "목": 1,
+        "화": 1,
+        "토": 4,
+        "금": 0,
+        "수": 2
+      },
+      "daewoonDirection": "역행",
+      "firstDaewoon": {
+        "startAge": 10,
+        "ganji": "갑자",
+        "ganSipseong": "편관"
+      }
+    }
+  },
+  {
+    "input": {
+      "year": 1988,
+      "month": 8,
+      "day": 15,
+      "hour": 9,
+      "minute": 0,
+      "gender": "male",
+      "calendar": "lunar"
+    },
+    "expect": {
+      "ganji": {
+        "year": "무진",
+        "month": "신유",
+        "day": "계미",
+        "hour": "정사"
+      },
+      "ilgan": "계",
+      "ilganOhaeng": "수",
+      "woljji": "유",
+      "season": "가을",
+      "ohaengCount": {
+        "목": 0,
+        "화": 2,
+        "토": 3,
+        "금": 2,
+        "수": 1
+      },
+      "daewoonDirection": "순행",
+      "firstDaewoon": {
+        "startAge": 6,
+        "ganji": "임술",
+        "ganSipseong": "겁재"
+      }
+    }
+  }
+]

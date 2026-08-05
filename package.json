@@ -1,0 +1,22 @@
+{
+  "name": "sajoo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "ingest": "tsx apps/batch/src/ingest.ts",
+    "test": "npm run test -w @sajoo/core",
+    "check": "npm run check -w @sajoo/core",
+    "verify": "npm run verify:libs && npm run verify:engine",
+    "verify:libs": "node .claude/skills/saju-verify/crosscheck.mjs",
+    "verify:engine": "tsx .claude/skills/saju-verify/regression.mjs"
+  },
+  "devDependencies": {
+    "manseryeok": "^2.0.0",
+    "tsx": "^4.22.4"
+  }
+}

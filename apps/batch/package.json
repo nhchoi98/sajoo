@@ -1,0 +1,16 @@
+{
+  "name": "@sajoo/batch",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "tsx src/ingest.ts"
+  },
+  "dependencies": {
+    "@sajoo/core": "*",
+    "marked": "^15.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.4"
+  }
+}

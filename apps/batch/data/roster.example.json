@@ -1,0 +1,22 @@
+[
+  {
+    "id": "p01",
+    "name": "홍길동",
+    "gender": "male",
+    "year": 1990,
+    "month": 3,
+    "day": 15,
+    "time": [9, 30],
+    "placeRaw": "서울"
+  },
+  {
+    "id": "p02",
+    "name": "성춘향",
+    "gender": "female",
+    "year": 1992,
+    "month": 11,
+    "day": 2,
+    "time": null,
+    "placeRaw": "부산"
+  }
+]

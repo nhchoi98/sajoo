@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.env
+.env.*
+!.env.example
+.vite
+
+# ── 개인정보·산출물은 커밋하지 않는다 ────────────────────────────────
+# 로스터(이름·생년월일시·출생지)는 로컬 전용. 형식은 example 파일 참고.
+apps/batch/data/*.json
+!apps/batch/data/roster.example.json
+# 원자료(설문 CSV 등)
+DOCS/
+# 계산 결과·리포트·PDF (실명이 파일명에 들어간다)
+out/
