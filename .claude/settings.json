@@ -13,8 +13,6 @@
       "Bash(ls:*)"
     ],
     "deny": [
-      "Read(./apps/batch/data/roster.json)",
-      "Read(./DOCS/**)",
       "Read(./.env)",
       "Read(./.env.*)"
     ]
